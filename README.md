@@ -17,3 +17,22 @@ https://pan.quark.cn/s/1a5981ee72ea
 
 ## Acknowledgements
 Our code is origin from [UAMT](https://github.com/yulequan/UA-MT), [SASSNet](https://github.com/kleinzcy/SASSnet), [DTC](https://github.com/HiLab-git/DTC), and [MC-Net+](https://github.com/ycwu1997/MC-Net),and [CC-Net+](https://github.com/Cuthbert-Huang/CC-Net) Thanks to these authors for their excellent work.
+
+
+## Paper
+
+[Dynamic Mask Stitching-Guided Region Consistency for Semi-Supervised 3D Medical Image Segmentation](https://doi.org/10.1016/j.eswa.2025.128547), *Expert Systems with Applications*, 2025.
+
+## Citation
+
+```bibtex
+@article{wang2025dynamic,
+  title={Dynamic mask stitching-guided region consistency for semi-supervised 3D medical image segmentation},
+  author={Wang, Jiahui and Ruan, Dongsheng and Li, Yang and Tan, Tao and Wu, Lianming and Yang, Guang and Jiang, Mingfeng},
+  journal={Expert Systems with Applications},
+  volume={292},
+  pages={128547},
+  year={2025},
+  doi={10.1016/j.eswa.2025.128547}
+}
+```
