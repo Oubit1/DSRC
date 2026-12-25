@@ -19,6 +19,18 @@ https://pan.quark.cn/s/1a5981ee72ea
 Our code is origin from [UAMT](https://github.com/yulequan/UA-MT), [SASSNet](https://github.com/kleinzcy/SASSnet), [DTC](https://github.com/HiLab-git/DTC), and [MC-Net+](https://github.com/ycwu1997/MC-Net),and [CC-Net+](https://github.com/Cuthbert-Huang/CC-Net) Thanks to these authors for their excellent work.
 
 
+## Method Overview
+
+![DSRCNet architecture](assets/architecture.png)
+
+*Overview of DSRCNet: a dynamic mask generation (MG) module produces stitching masks from current predictions, and voxel-level region consistency regularization ties together the labeled, unlabeled and stitched-image predictions.*
+
+## Results
+
+![Qualitative comparison on LA](assets/results.png)
+
+*Qualitative comparison on the left atrium (LA) dataset with 5%, 10% and 20% labeled data. DSRCNet (Ours) recovers finer boundary details than UA-MT, SASSNet, DTC, MCNet and CCNet, especially in the low-label regime.*
+
 ## Paper
 
 [Dynamic Mask Stitching-Guided Region Consistency for Semi-Supervised 3D Medical Image Segmentation](https://doi.org/10.1016/j.eswa.2025.128547), *Expert Systems with Applications*, 2025.
